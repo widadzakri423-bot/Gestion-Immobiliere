@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Gestion-Immobiliere/static/css/main.e6c13ad2.css",
+    "main.js": "/Gestion-Immobiliere/static/js/main.56d35281.js",
+    "static/js/453.83483817.chunk.js": "/Gestion-Immobiliere/static/js/453.83483817.chunk.js",
+    "index.html": "/Gestion-Immobiliere/index.html",
+    "main.e6c13ad2.css.map": "/Gestion-Immobiliere/static/css/main.e6c13ad2.css.map",
+    "main.56d35281.js.map": "/Gestion-Immobiliere/static/js/main.56d35281.js.map",
+    "453.83483817.chunk.js.map": "/Gestion-Immobiliere/static/js/453.83483817.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.56d35281.js"
+  ]
+}
